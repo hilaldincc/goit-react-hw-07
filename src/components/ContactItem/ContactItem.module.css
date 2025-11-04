@@ -1,0 +1,11 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #eaeaea;
+  font-size: 1rem;
+}
+
+.button {
+  composes: deleteButton from "../../index.css";
+}

@@ -1,0 +1,14 @@
+.wrapper {
+  composes: filterWrapper from "../../index.css";
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  color: #eaeaea;
+  font-weight: 500;
+}
+
+.input {
+  margin-top: 6px;
+}

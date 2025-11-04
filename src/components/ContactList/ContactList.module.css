@@ -1,0 +1,30 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem auto;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.list li {
+  background-color: #181818;
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #eaeaea;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 0 8px rgba(0, 255, 153, 0.08);
+}
+
+.list li:hover {
+  border-color: #00ff99;
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(0, 255, 153, 0.15);
+}
