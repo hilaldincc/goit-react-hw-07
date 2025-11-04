@@ -1,6 +1,7 @@
 .item {
   display: flex;
   justify-content: space-between;
+  width: 400px;
   align-items: center;
   color: #eaeaea;
   font-size: 1rem;

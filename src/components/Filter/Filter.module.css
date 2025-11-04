@@ -1,5 +1,7 @@
 .wrapper {
-  composes: filterWrapper from "../../index.css";
+  width: 100%;
+  max-width: 400px;
+  margin: 1.5rem auto;
 }
 
 .label {
@@ -7,8 +9,23 @@
   flex-direction: column;
   color: #eaeaea;
   font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
 }
 
 .input {
   margin-top: 6px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #f2f2f2;
+  padding: 8px 10px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  border-color: #00ff99;
+  box-shadow: 0 0 8px rgba(0, 255, 153, 0.3);
+  outline: none;
 }
